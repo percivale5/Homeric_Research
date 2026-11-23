@@ -4,7 +4,10 @@ theme: custom-uncover
 paginate: true
 ---
 
-# FYW 1141 Homer And History
+# 3 Notes on Fate in *The Odyssey*
+
+![w:700](images/moirai_tapestry.jpg)
+*The Moirai*
 
 ---
 
