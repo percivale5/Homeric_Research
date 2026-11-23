@@ -28,3 +28,7 @@ section.img-right figcaption, section.img-left figcaption {
   opacity: 0.8;
   margin-top: 8px;
 }
+
+h1{
+  font-size: 60px;
+}

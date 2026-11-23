@@ -6,9 +6,22 @@ paginate: true
 
 # 3 Notes on Fate in *The Odyssey*
 
-![w:700](images/moirai_tapestry.jpg)
+![w:950](images/moirai_tapestry.jpg)
 *The Moirai*
 
+---
+# Introduction
+---
+# Act of fate #1
+---
+---
+# Act of fate #2
+---
+---
+# Act of fate #3
+---
+---
+# Conclusion
 ---
 
 <!-- _class: img-left -->
