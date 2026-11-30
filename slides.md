@@ -2,6 +2,7 @@
 marp: true
 theme: custom-uncover
 paginate: true
+auto-scaling: true
 ---
 
 # 3 Notes on Fate in *The Odyssey*
@@ -11,60 +12,95 @@ paginate: true
 
 ---
 
+<!-- class: img-left -->
+
+<figure>
+    <img src="images/fates_dublin.jpg">
+    <figcaption>Three Norse Fates Statue in Dublin</figcaption>
+</figure>
+
 # What is *fate*?
+* External
+    * Kierkegaard
+    * Agency
+* Connected to the gods
 
 ---
+
+<!-- class: wrap-right -->
+
+
+<figure>
+    <img src="images/dinos.jpg">
+    <figcaption>Bowl Fragment showing Heads of Fates</figcaption>
+</figure>
 
 # Homeric Fate in Popular Belief
 
----
+* Fate iconography
+    * influenced *by* popular religion, and *influencing* popular religion (Dietrich)
 
-Homeric poets use of popular belief "in order to create new religious concepts or picturesque expressions" (Dietrich)
-
-**Spinning** Moira/Aisa as "poetic development" (98), as opposed to something more... anthropological?
 
 ---
 
-# Homeric Fate as Poet's Tool
+>Homeric poets use of popular belief "in order to create new religious concepts or picturesque expressions" (Dietrich)
+**Spinning** Moira/Aisa as "poetic development" (98), as opposed to something more... anthropological
 
 ---
 
 <!-- _class: img-left -->
 
-Talk about fate as it relates to the storytelling of the Odyssey (**fate as poet's tool**)
-- influenced *by* popular religion, and *influencing* popular religion (Dietrich)
-- *how* the poets talk about fate
-    - formulae?
-    - aspect of "fate" verbs (aorist vs. perfect vs. past perfect)
- 
 <figure>
     <img src="images/demodocus.png">
     <figcaption>Demodocus sings of Troy</figcaption>
 </figure>
 
+# Homeric Fate as Poet's Tool
+
+* language of fate as way to handle "externality"
+    * Storytelling
+* *how* the poets talk about fate
+    * formulae
+    * aspect of "fate" verbs (aorist vs. perfect vs. past perfect)
+
 ---
 
-Phemius (in a very desperate moment) on being a singer-of-tales: 
-He is a "bard... who sings for gods and men" (22.371)
-Phemius: 
-"I am self-taught, and a god has planted in my heart
-All sorts of songs and stories, and I can sing to you
-As to a god..." (22.372-22.374)
 
----
-
-<!-- _class: img-right -->
-
-What role does the "instrument of fate" play in this divinely inspired song? Is this language/knowledge given to aid the singer in the telling/making of the song?
+<!-- _class: wrap-right -->
 
 <figure>
     <img src="images/phemius.jpg">
     <figcaption>Phemius sings to the Suitors</figcaption>
 </figure>
 
+Phemius (in a very desperate moment) on being a singer-of-tales: 
+He is a "bard... who sings for gods and men" (22.371)
+Phemius: 
+"I am self-taught, and a god has planted in my heart
+All sorts of songs and stories, and I can sing to you
+As to a god..." (22.372-22.374) What role does the "instrument of fate" play in this divinely inspired song? Is this language/knowledge given to aid the singer in the telling/making of the song?
+
+
+
 ---
 
+<!-- class: img-bottom -->
+
 # Fate and Human Agency
+
+<figure>
+    <img src="images/Odysseus.jpg">
+    <figcaption>Odysseus kills the suitors</figcaption>
+</figure>
+
+---
+
+Compare these two passages:
+
+|"They took his advice and gave it their best,<br>But Athena made their shots all come to nothing..."<br>22.271-22.272|"He spoke and they all threw their sharp spears<br>With deadly aim..."<br>22.280-22.281|
+|---|---|
+
+There's an apparently strange coexistence of human effort being secondary to divine will and human effort being ultimately triumphant. Maybe the divide isn't so simple.
 
 ---
 
@@ -75,15 +111,6 @@ Have been destroyed *by divine destiny*
 Indeed, "they have brought **upon themselves** / An ugly **fate**" (22.440-22.441)
 <br>
 Interesting...
-
----
-
-Compare these two passages:
-
-|"They took his advice and gave it their best,<br>But Athena made their shots all come to nothing..."<br>22.271-22.272|"He spoke and they all threw their sharp spears<br>With deadly aim..."<br>22.280-22.281|
-|---|---|
-
-There's an apparently strange coexistence of human effort being secondary to divine will and human effort being ultimately triumphant. Maybe the divide itsn't so simple.
 
 ---
 

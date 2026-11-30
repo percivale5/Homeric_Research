@@ -1,34 +1,123 @@
 /* @theme custom-uncover */
 @import 'uncover';
 
+/* Generous safe-zone margins on all slides (extra bottom space clears the page number) */
+section {
+  padding: 48px 48px 64px 48px;
+}
+
+/* =========================================
+   1. FIXED COLUMN LAYOUTS (No text wrap)
+   ========================================= */
 section.img-right, section.img-left {
+  text-align: left;
+  align-items: flex-start;
+  justify-content: center;
+}
+/* 360px image + 48px outer padding + 32px gap */
+section.img-right { padding: 48px 440px 64px 48px; }
+section.img-left  { padding: 48px 48px 64px 440px; }
+
+section.img-right figure, section.img-left figure {
+  position: absolute;
+  top: 48px;
+  bottom: 64px;
+  width: 360px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+section.img-right figure { right: 48px; }
+section.img-left  figure { left: 48px; }
+
+section.img-right figure img, section.img-left figure img {
+  max-width: 100%;
+  max-height: calc(100% - 45px);
+  width: auto;
+  height: auto;
+  display: block;
+}
+
+/* =========================================
+   2. TEXT-WRAPPING LAYOUTS (Floated)
+   ========================================= */
+section.wrap-right, section.wrap-left {
+  display: block;
+  text-align: left;
+  padding: 48px 48px 64px 48px;
+}
+
+section.wrap-right figure, section.wrap-left figure {
+  width: 360px;
+  margin-top: 8px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+section.wrap-right figure {
+  float: right;
+  margin-left: 32px;
+}
+section.wrap-left figure {
+  float: left;
+  margin-right: 32px;
+}
+
+section.wrap-right figure img, section.wrap-left figure img {
+  width: 100%;
+  display: block;
+}
+
+section.wrap-left ul, section.wrap-left ol {
+  overflow: hidden;
+}
+
+/* =========================================
+   3. TOP & BOTTOM STACKED LAYOUTS
+   ========================================= */
+section.img-top, section.img-bottom {
   text-align: left;
   align-items: flex-start;
   justify-content: flex-start;
 }
-section.img-right { padding: 60px 480px 60px 60px; }
-section.img-left  { padding: 60px 60px 60px 480px; }
+section.img-top    { padding: 300px 48px 64px 48px; }
+section.img-bottom { padding: 48px 48px 316px 48px; }
 
-section.img-right figure, section.img-left figure {
+section.img-top figure, section.img-bottom figure {
   position: absolute;
-  top: 140px;
-  width: 380px;
+  left: 48px;
+  right: 48px;
+  height: 220px;
   margin: 0;
-  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
-section.img-right figure { right: 60px; }
-section.img-left  figure { left: 60px; }
+section.img-top figure    { top: 48px; }
+section.img-bottom figure { bottom: 64px; }
 
-section.img-right figure img, section.img-left figure img {
-  width: 100%;
+section.img-top figure img, section.img-bottom figure img {
+  max-width: 130%;
+  max-height: 130%;
+  width: auto;
+  height: auto;
   display: block;
 }
-section.img-right figcaption, section.img-left figcaption {
+
+/* =========================================
+   4. SHARED CAPTION & HEADING STYLES
+   ========================================= */
+section.img-right figcaption, section.img-left figcaption,
+section.wrap-right figcaption, section.wrap-left figcaption,
+section.img-top figcaption, section.img-bottom figcaption {
   font-size: 0.6em;
   opacity: 0.8;
   margin-top: 8px;
 }
 
-h1{
+h1 {
   font-size: 60px;
 }
