@@ -52,6 +52,6 @@ What about when the "gods... in Homer are said to spin a fate for men"? (98)
             - whatever the gods spin, they could give another way?
         - "Moira and Aisa do not spin the whole span of life" (99)
 
-Homeric poets use of popular belief "in order to create new religios concepts or picturesque expressions"
+Homeric poets use of popular belief "in order to create new religious concepts or picturesque expressions"
 
 popular belief + homeric stuff -> plato?

@@ -10,18 +10,23 @@ paginate: true
 *The Moirai*
 
 ---
-# Introduction
+
+# What is *fate*?
+
 ---
-# Act of fate #1
+
+# Homeric Fate in Popular Belief
+
 ---
+
+Homeric poets use of popular belief "in order to create new religious concepts or picturesque expressions" (Dietrich)
+
+**Spinning** Moira/Aisa as "poetic development" (98), as opposed to something more... anthropological?
+
 ---
-# Act of fate #2
----
----
-# Act of fate #3
----
----
-# Conclusion
+
+# Homeric Fate as Poet's Tool
+
 ---
 
 <!-- _class: img-left -->
@@ -56,6 +61,48 @@ What role does the "instrument of fate" play in this divinely inspired song? Is 
     <img src="images/phemius.jpg">
     <figcaption>Phemius sings to the Suitors</figcaption>
 </figure>
+
+---
+
+# Fate and Human Agency
+
+---
+
+Odysseus says of the dead suitors:
+"...These men
+Have been destroyed *by divine destiny*
+***And** their own recklessness*..." (22.436-22.438)
+Indeed, "they have brought **upon themselves** / An ugly **fate**" (22.440-22.441)
+<br>
+Interesting...
+
+---
+
+Compare these two passages:
+
+|"They took his advice and gave it their best,<br>But Athena made their shots all come to nothing..."<br>22.271-22.272|"He spoke and they all threw their sharp spears<br>With deadly aim..."<br>22.280-22.281|
+|---|---|
+
+There's an apparently strange coexistence of human effort being secondary to divine will and human effort being ultimately triumphant. Maybe the divide itsn't so simple.
+
+---
+
+# Conclusion
+
+---
+
+<!-- _class: invert -->
+
+
+
+
+
+
+
+
+
+
+
 
 ---
 
